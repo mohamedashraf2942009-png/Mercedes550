@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    color: white;
+}
+
+
+header {
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: black;
+    align-items: center;
+}
+
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff0000;
+}
+
+
+nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+    color: #ff0000;
+}
+
+
+.hero {  
+    background: url(img/الخلفيه.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 90vh;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+
+.hero h2 {
+    font-size: 55px;
+    margin-bottom: 30px;
+}
+
+
+.hero p {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+
+.btn {
+    background: red;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+
+.btn:hover {
+    background: darkred;
+}
+
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin: 50px 0 30px;
+}
+
+.cars {
+    background: linear-gradient(to bottom,red,black);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.car-box {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.car-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.car-box:hover {
+    transform: scale(1.05);
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    margin-top: 40px;
+}
+
+
+.booking{
+    background-color: #ccc;
+    background-size: cover;
+}
+
+
+
+.DD{
+    
+    color: red;
+    font-size: 50px;
+}
+
+
+.form {
+  background: black;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+
+.ha{
+   color: white;
+  display: flex;
+  gap: 1rem;
+}
+
+
+input, select, textarea {
+  width: 100%;
+  padding: .9rem;
+  border-radius: 15px;
+  border: 1px solid red;
+  margin-top: .9rem;
+}
+
+
+
+.mm{
+   color: white;
+    background-color: black;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    display: inline-block;
+    padding: 12px 25px;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+    border: none;
+}
+
+
+.mm:hover{
+    background-color: red;
+    transform: scale(1.1);
+}
+
+
+.mmm{
+   color: white;
+    background-color: black;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    display: inline-block;
+    padding: 12px 25px;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+    border: none;
+}
+
+
+.mmm:hover{
+    background-color: red;
+    transform: scale(1.1);
+}
+
+
+.full{
+    color: white;
+}
+
+
+.po {
+    background: red;
+    padding: 12px 25px;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 50px;
+    transition: 0.3s;
+    display: flex;
+}
+
+.po:hover {
+    background: #b30000;
+}
+
+
+
+.social-icons a{
+    color: white;
+    font-size: 1.7em;
+    padding: 20px;
+}
+
+
+
+.npnp{
+background-color: black;
+background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+height: 90vh;
+}
+
+
+
+.title{
+    display: flex;
+    justify-content: center;
+    color: red;
+    font-size: 4.2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+.card{
+    background-color: #ccc;
+    width: 21.25em;
+    box-shadow: 0 5px 25px rgba(1 1 1/15%);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: 0.7s ease;
+}
+
+
+.card :hover{
+transform: scale(1.1);
+}
+
+
+.icon{
+    color: red;
+    font-size: 8em;
+    text-align: center;
+}
+
+
+.info{
+    text-align: center;
+}
+
+
+.info h3{
+    color: red;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin: 10px;
+}
+
+
+.rating {
+    direction: rtl; 
+    unicode-bidi: bidi-override;
+    text-align: center;
+    font-size: 100px; 
+}
+
+.rating input {
+    display: none; 
+}
+
+.rating label {
+    color: #ccc; 
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.rating label:hover,
+.rating label:hover ~ label {
+    color: gold; 
+}
+
+.rating input:checked ~ label {
+    color: #ccc; 
+}
+
+.rating input:checked + label,
+.rating input:checked + label ~ label {
+    color: gold; 
+}
+
+
+
+.mercedes-container {
+    background: linear-gradient(to bottom,black,red);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    padding: 20px;
+}
+
+.mercedes-info {
+    background: linear-gradient(145deg, black, black);
+    border: 3px solid #ff0000;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 0 20px red, 0 0 40px red inset; 
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mercedes-info:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px red, 0 0 50px red inset;
+}
+
+.mercedes-info h1 {
+    margin-bottom: 15px;
+    font-size: 28px;
+    color: white;
+    text-shadow: 0 0 10px red;
+}
+
+.mercedes-info img {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.mercedes-info p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.mercedes-info ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+}
+
+.mercedes-info ul li {
+    padding: 5px 0;
+    font-size: 15px;
+}
+
+.mercedes-info a {
+    color: red;
+    text-decoration: none;
+}
+
+.mercedes-info a:hover {
+    text-decoration: underline;
+}
+
+
+
+@media (max-width: 1023px) {
+    header {
+        padding: 15px 20px;
+    }
+    
+    .navigation a {
+        padding-left: 15px;
+        font-size: 1em;
+    }
+
+    section {
+        padding: 80px 5%;
+    }
+
+    .title {
+        font-size: 1.8em;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .navigation {
+        margin-top: 10px;
+    }
+    
+    .navigation a {
+        padding: 0 10px;
+    }
+
+    .main h2 {
+        font-size: 1.2em;
+    }
+    
+    .main h3 {
+        font-size: 1.3em;
+    }
+    
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 450px) {
+    .main h2 span {
+        font-size: 1.5em;
+    }
+    
+    .navigation a {
+        font-size: 0.9em;
+        padding: 0 5px;
+    }
+}
